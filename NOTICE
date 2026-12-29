@@ -1,0 +1,18 @@
+Unitree H1 Description
+
+The H1 model is derived from Unitree Robotics mesh and URDF files.
+https://github.com/unitreerobotics/unitree_ros
+See LICENSE and LICENSES/Unitree-ROS-BSD-3-Clause.txt for the original
+BSD 3-Clause notices and terms.
+
+Visual URDF files and any reduced meshes adapt these materials for ROS.
+MODEL_ASSET_NOTICE.md identifies the upstream models. Existing licenses
+and any earlier permissions remain in effect. No trademark rights are granted.
+
+Copyright 2026 XGC-Team contributors.
+Only the original XGC model contributions and documentation are licensed
+under CC BY-NC 4.0. See LICENSES/CC-BY-NC-4.0.txt.
+
+New XGC distribution scripts, workflows and the release inventory test
+are licensed under LicenseRef-XGC-NonCommercial-1.0.
+See LICENSES/LicenseRef-XGC-NonCommercial-1.0.txt.
