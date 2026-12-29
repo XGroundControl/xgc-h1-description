@@ -1,0 +1,50 @@
+apt:
+  depends:
+  - ros-jazzy-urdf
+  distribution: noble
+  install:
+  - ros-jazzy-xgc-h1-description
+  package_architectures:
+    ros-jazzy-xgc-h1-description:
+    - amd64
+    - arm64
+  packages:
+  - ros-jazzy-xgc-h1-description
+groups:
+- ros2
+- robot
+- description
+id: xgc-ros-jazzy-h1-description
+kind: ros2-apt
+name: Unitree H1 Description (Jazzy)
+ownership:
+  paths:
+  - /opt/ros/jazzy/share/h1_description
+  - /opt/ros/jazzy/share/ament_index/resource_index/packages/h1_description
+  - /opt/ros/jazzy/share/ament_index/resource_index/package_run_dependencies/h1_description
+  - /opt/ros/jazzy/share/ament_index/resource_index/parent_prefix_path/h1_description
+release:
+  apt_versions:
+    noble: 0.1.0-3
+  ci_workflow: ci.yml
+  ref: jazzy
+  repository: XGroundControl/xgc-h1-description
+  workflow: release.yml
+ros:
+  distro: jazzy
+  packages:
+  - h1_description
+schema: xgc2.product.v1
+summary: Unitree H1 visual description for ROS Jazzy.
+usage:
+  install: 'sudo apt update
+
+    sudo apt install ros-jazzy-xgc-h1-description
+
+    '
+  smoke_test: 'ros2 pkg prefix h1_description
+
+    test -f /opt/ros/jazzy/share/h1_description/urdf/h1_visual.urdf
+
+    '
+version: 0.1.0-3
