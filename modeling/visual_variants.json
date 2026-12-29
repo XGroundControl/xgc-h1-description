@@ -1,0 +1,36 @@
+{
+  "robot": "h1",
+  "release_visual": "reference",
+  "hard_vehicle_triangle_cap": null,
+  "default_urdf_unchanged": "urdf/h1_visual.urdf",
+  "lod_tiers": {
+    "high": "lod10k",
+    "medium": "lod_medium",
+    "low": "lod1500"
+  },
+  "variants": {
+    "reference": {
+      "urdf": "urdf/h1_visual.urdf",
+      "vehicle_triangles": 282924
+    },
+    "lod10k": {
+      "role": "lod_high",
+      "urdf": "urdf/h1_visual_lod10k.urdf",
+      "vehicle_triangles": 9774,
+      "nominal_vehicle_triangle_budget": 10000
+    },
+    "lod_medium": {
+      "role": "lod_medium",
+      "urdf": "urdf/h1_visual_lod_medium.urdf",
+      "vehicle_triangles": 4950,
+      "nominal_vehicle_triangle_budget": 5000
+    },
+    "lod1500": {
+      "role": "lod_low",
+      "urdf": "urdf/h1_visual_lod1500.urdf",
+      "vehicle_triangles": 2974,
+      "nominal_vehicle_triangle_budget": 1500,
+      "hard_vehicle_triangle_cap": null
+    }
+  }
+}

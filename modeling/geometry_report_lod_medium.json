@@ -1,0 +1,9 @@
+{
+  "intentionally_empty_visual_meshes": {
+    "meshes/lod_medium/logo_link.dae": {
+      "role": "decorative_logo",
+      "reason": "coherent omission of decorative lettering"
+    }
+  },
+  "vehicle_triangles": 4950
+}
